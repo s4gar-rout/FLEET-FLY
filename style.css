@@ -1,0 +1,73 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+@font-face {
+  font-family: font1;
+  src: url(./Assets/fonts/CaviarDreams.ttf);
+}
+@font-face {
+  font-family: font2;
+  src: url(./Assets/fonts/CaviarDreams_Bold.ttf);
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+#hero-container {
+  height: 100vh;
+  width: 100%;
+  background-image: url(./Assets/niklas-jonasson-kEUqqARSlrw-unsplash.jpg);
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+#hero-text {
+  height: 15vw;
+  width: 100%;
+  font-family: font1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: vw;
+  flex-direction: column;
+}
+
+#hero-text h2 {
+  font-size: 8vw;
+  color: #0a1a2f;
+  margin-bottom: 0.4vw;
+}
+#hero-text p {
+  font-family: font2;
+  font-size: 1.2vw;
+  font-weight: 600;
+}
+
+#btn {
+  margin-bottom: 3vw;
+}
+
+#btn button {
+  padding: 1vw 4vw;
+  background-color: #0a1a2f;
+  color: white;
+  font-family: font1;
+  border: none;
+  font-size: 1.5vw;
+  transition: all 0.3s ease;
+  border-radius: 5px;
+}
+
+#btn button:hover {
+  background-color: white;
+  color: #0a1a2f;
+  font-size: 1.6vw;
+}
